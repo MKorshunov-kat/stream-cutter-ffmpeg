@@ -20,3 +20,7 @@
    ```bash
    git clone https://github.com/MKorshunov-kat/stream-cutter-ffmpeg.git
    cd stream-cutter-ffmpeg
+2. Установить зависимости (если есть `requirements.txt`):
+
+   ```bash
+   pip install -r requirements.txt
